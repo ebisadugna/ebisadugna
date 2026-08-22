@@ -1,12 +1,13 @@
 # Hi, I'm Ebisa Adugna 👋
 
-Software Developer with experience in React, TypeScript, Python, Node.js, Django, and ASP.NET. I enjoy building full-stack applications and working on AI-related projects.
+Software Developer with experience in React, TypeScript, Python, Node.js, Django, and ASP.NET. I enjoy building full-stack applications, working on AI-related projects, and deploying applications to cloud platforms.
 
 ## About Me
 
 - 💻 Full-stack software developer.
 - 🤖 Experienced in LLM evaluation and AI-related tasks.
 - 📝 Previously worked on LLM evaluation projects through Turing.
+- ☁️ Experienced with cloud deployment and DevOps.
 - 🌍 Open to remote opportunities.
 
 ## Technical Skills
@@ -15,6 +16,7 @@ Software Developer with experience in React, TypeScript, Python, Node.js, Django
 - **Frontend:** React, Next.js, Tailwind CSS
 - **Backend:** Node.js, Django, ASP.NET
 - **Databases:** PostgreSQL, MongoDB, Prisma
+- **Cloud & Deployment:** AWS, Vercel, Render
 - **Tools:** Git, GitHub, Docker, Firebase
 
 ## LLM Evaluation Experience
