@@ -21,7 +21,7 @@ Software Developer with experience in React, TypeScript, Python, Node.js, Django
 
 ## LLM Evaluation Experience
 
-I have experience evaluating AI-generated responses through Turing, including reviewing outputs for quality, accuracy, relevance, reasoning, and adherence to task guidelines. I am interested in AI, LLM evaluation, and human feedback for machine learning.
+I have experience evaluating AI-generated responses through Turing, including reviewing outputs for quality, accuracy, relevance, reasoning, and adherence to task guidelines. I am interested in AI, LLM evaluation, red-teaming, and human feedback for machine learning.
 
 ## Featured Projects
 
@@ -33,5 +33,3 @@ I have experience evaluating AI-generated responses through Turing, including re
 ## Connect With Me
 
 - GitHub: https://github.com/ebisadugna
-- LinkedIn: https://www.linkedin.com/in/ebisadugna
-- Portfolio: https://ebisa-portfolio.vercel.app/
