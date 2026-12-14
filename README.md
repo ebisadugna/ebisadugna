@@ -32,4 +32,4 @@ I have experience evaluating AI-generated responses through Turing, including re
 
 ## Connect With Me
 
-- GitHub: https://github.com/ebisadugna
+- Email: ebisadugna2019@gmail.com
